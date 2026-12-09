@@ -1,0 +1,123 @@
+
+
+body {
+  font-family: "Ibarra Real Nova", serif;
+  font-size: 16px;
+  line-height: auto;
+  color: #000000;
+  background-color: #E7E7E7;
+  
+}
+
+.container {
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding:  72px;
+
+}
+
+h1{ 
+  font-family: "Kapakana", cursive;
+  font-size: 128px;
+  font-weight: regular;
+  line-height: auto;
+  color: #A4505D;
+  
+}
+
+h2 { 
+    font-family: "Kapakana", cursive;
+     font-size: 48px;
+     font-weight: regular;
+     line-height: 45px;
+     color: #A4505D;
+  
+}
+
+main {
+  margin: 5px;
+  background-color: #C2C2C2;
+  max-width: 1000px;
+  padding: 50px;
+  
+}
+
+figure {
+  box-shadow: 5px 5px 10px gray;
+  margin: 25px;
+  padding: 15px;
+  
+}
+
+figure img {
+  display: block;
+  padding: 15px;
+  width: 100%;
+  height: auto;
+  margin: auto;
+  
+  
+  
+}
+
+section {
+  margin: 10px;
+  padding: 15px;
+  
+}
+
+.timeline {
+  list-style: circle;
+  line-height: 75px;
+  
+}
+
+.timeline li {
+  list-style: circle;
+  
+}
+
+blockquote {
+  font-size: 28px;
+  font-style: "Ibarra Real Nova", serif;
+  color: #E7E7E7;
+  border-left: 25px;
+  padding-left: 15px;
+  font-style: italic;
+  
+  
+}
+
+.small-image {
+    width: 150px;
+    height: auto;
+}
+
+.links a {
+  color: #A4505D;
+   
+  
+
+}
+
+.links a:hove {
+  text-decoration: underline;
+  
+}
+
+.links a:focus {
+  background-color: #A4505D;
+  
+}
+
+.date {
+  font-family: "Kapakana", cursive;
+  font-size: 45px;
+}
+
+.tagline {
+  font-family:"Ibarra Real Nova", serif;
+  font-size: 15px;
+}
+
